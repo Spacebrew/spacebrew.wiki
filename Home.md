@@ -1,2 +1,2 @@
-[Client API Documentation](clietnapi)
+[Client API Documentation](wiki/clietnapi)
 [Server API Documentation](serverapi)
