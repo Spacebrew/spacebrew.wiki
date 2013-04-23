@@ -1,3 +1,3 @@
-[Client API Documentation](wiki/clietnapi)
+[Client API Documentation](https://github.com/Spacebrew/spacebrew/wiki/clientapi)
 
-[Server API Documentation](serverapi)
+[Server API Documentation](https://github.com/Spacebrew/spacebrew/wiki/serverapi)
