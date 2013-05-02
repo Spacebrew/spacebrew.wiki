@@ -1,6 +1,6 @@
 This document describes the API for communications between a Client app and the Spacebrew server. All communication is sent in json format. There are two different types of communications that take place between these two entities:  
-1. `Connect Client App to Spacebrew Server`  
-2. `Send Data Between Client App and Spacebrew Server`  
+1. [`Connect Client App to Spacebrew Server`](#connect-client-app-to-spacebrew-server)  
+2. [`Send Data Between Client App and Spacebrew Server`](#send-data-between-client-app-and-spacebrew-server)  
   
 ## Connect Client App to Spacebrew Server
 To connect a Client app to the Spacebrew server the Client app sends a configuration message that follows the structure defined below. This message includes the app's name, description, publishers and subscriptions.
