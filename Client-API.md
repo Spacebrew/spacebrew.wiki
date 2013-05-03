@@ -3,7 +3,7 @@ This document describes the API for communications between a Client app and the 
 2. `Send Data Between Client App and Spacebrew Server`   
   
 ## Connect Client App to Spacebrew Server
-To connect a Client app to the Spacebrew server the Client app sends a configuration message that follows the structure defined below. This message includes the app's name, description, publishers and subscriptions.
+To connect a Client app to the Spacebrew server the Client app sends a configuration message once the websockets connection has been established. The syntax for these messages should follow the structure defined below. This message includes the app's name, description, publishers and subscriptions.
 
 ```
 {
