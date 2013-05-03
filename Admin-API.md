@@ -1,3 +1,11 @@
+This document describes the API for communications between an Admin app and the Spacebrew server. All communications are sent in json format. There are several different types of communications that take place between these two entities:  
+1. `Register Admin App`  
+2. `New Client App Connected or Existing Client Updated`  
+3. `Client App Disconnected`  
+4. `Route Added`  
+5. `Route Removed`  
+6. `Data Published`  
+  
 ## Register Admin App
 Message that is sent by Admin apps to Spacebrew server to identify itself as an Admin app. This message is also forwarded by the Spacebrew server to all connected Admins apps.  
   
@@ -140,4 +148,3 @@ Message that holds the data that is being sent by a publisher. This message feat
     }
 }
 ```
-
