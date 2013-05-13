@@ -6,6 +6,8 @@ This document describes the API for communications between an Admin app and the 
 5. `Route Removed`  
 6. `Data Published`  
   
+Current Admin API Version: 0.2  
+  
 ## Register Admin App
 Message that is sent by Admin apps to Spacebrew server to identify itself as an Admin app. This message is also forwarded by the Spacebrew server to all connected Admins apps.  
   
