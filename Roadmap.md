@@ -2,10 +2,15 @@
 
 I) Formalize and fully document Client API
  - This will be a master API that will be used to base all language APIs off of. It should have base versions of function calls that will be clear, understandable, and regular for as many languages as possible.
+
 II) Formalize and fully document Server/Client Communication
+
 III) Ensure that all libraries we are providing match the previous two specs. Probably also create a test suite to test communication protocols as well as client APIs.
+
 IV) Add federation
+
 V) Formalize and fully document Server/Server Communication
+
 VI) Refactor the server to some optimized language: Go, or C++, or Erlang, or Python
  - "The idea generally is to make a standalone server as fast as possible."
 
