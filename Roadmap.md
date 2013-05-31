@@ -1,4 +1,4 @@
-Milestones? Important key things to do?
+# Milestones? Important key things to do?
 
 I) Formalize and fully document Client API
  - This will be a master API that will be used to base all language APIs off of. It should have base versions of function calls that will be clear, understandable, and regular for as many languages as possible.
@@ -10,7 +10,7 @@ VI) Refactor the server to some optimized language: Go, or C++, or Erlang, or Py
  - "The idea generally is to make a standalone server as fast as possible."
 
 
-Other major milestones to discuss:
+# Other major milestones to discuss:
 
 A) Include an API for the Server, so it can be used directly in projects (this paired with Federation would allow for p2p comm.)
 
