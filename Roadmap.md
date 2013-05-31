@@ -2,6 +2,7 @@
 
 I) Formalize and fully document Client API
  - This will be a master API that will be used to base all language APIs off of. It should have base versions of function calls that will be clear, understandable, and regular for as many languages as possible.
+ - One part of this will be deciding what our target platforms are, or some set of platforms that we at least want to keep in mind when we consider adding new types (i.e., Arduino Uno? Flash?)
 
 II) Formalize and fully document Server/Client Communication
 
