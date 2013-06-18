@@ -13,13 +13,20 @@ II) Formalize and fully document Server/Client Communication
 
 III) Ensure that all supported libraries match the previous two specs. Probably also create a test suite to test communication protocols as well as client APIs.
 
-IV) Add federation
+IV) Base types: how can we talk about 
+a) reserved types (Vec2, Vec3, CvBlob, ?)
+b) creating your own "known" type (e.g. I make apps that send "MyDopeType")
+c) one-off types
+
+V) High performance: what's the barrier to sending binary data or other high-performance stuff?
+
+VI) Add federation
 * What is meant by this?
 
-V) Formalize and fully document Server/Server Communication
+VII) Formalize and fully document Server/Server Communication
 * Do we have server/server communication? What do you have in mind here?
 
-VI) Refactor the server to some optimized language: Go, or C++, or Erlang, or Python
+VIII) Refactor the server to some optimized language: Go, or C++, or Erlang, or Python
 * "The idea generally is to make a standalone server as fast as possible."
 * I think this should be a future release and not version 1.0. Definitely up for discussion (JT)
 
