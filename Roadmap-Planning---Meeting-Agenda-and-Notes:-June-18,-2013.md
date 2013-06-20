@@ -2,34 +2,34 @@
 
   
 ### Milestones? Important key things to do?
-
-1. Formalize and fully document Client API for release 1.0
-  * This will be a master API that will be used to base all language APIs off of. It should have base versions of function calls that will be clear, understandable, and regular for as many languages as possible.  
-  * One part of this will be deciding what our target platforms are, or some set of platforms that we at least want to keep in mind when we consider adding new types (i.e., Arduino Uno? Flash?).  
-    * We should create comprehensive list and identify which ones we want to support for release 1.0 and which ones should be considered for future releases.
+I) Formalize and fully document Client API for release 1.0
+* This will be a master API that will be used to base all language APIs off of. It should have base versions of function calls that will be clear, understandable, and regular for as many languages as possible.  
+* One part of this will be deciding what our target platforms are, or some set of platforms that we at least want to keep in mind when we consider adding new types (i.e., Arduino Uno? Flash?).  
+  * We should create comprehensive list and identify which ones we want to support for release 1.0 and which ones should be considered for future releases.
  
-2. Formalize and fully document Server/Client Communication
-  * Identify if there are any additional features we want to add to the communication protocol for release 1.0
-  * Consider if we want to add any attributes to communication thinking about extendability for future
+II) Formalize and fully document Server/Client Communication
+* Identify if there are any additional features we want to add to the communication protocol for release 1.0
+* Consider if we want to add any attributes to communication thinking about extendability for future
 
-* Ensure that all supported libraries match the previous two specs. Probably also create a test suite to test communication protocols as well as client APIs.
+III) Ensure that all supported libraries match the previous two specs. Probably also create a test suite to test communication protocols as well as client APIs.
 
-* Base types: how can we talk about 
-  * reserved types (Vec2, Vec3, CvBlob, ?)
-  * creating your own "known" type (e.g. I make apps that send "MyDopeType")
-  * one-off types
+IV) Base types: how can we talk about 
+* reserved types (Vec2, Vec3, CvBlob, ?)
+* creating your own "known" type (e.g. I make apps that send "MyDopeType")
+* one-off types
 
-* High performance: what's the barrier to sending binary data or other high-performance stuff?
+V) High performance: what's the barrier to sending binary data or other high-performance stuff?
 
-* Add federation
-  * What is meant by this?
+VI) Add federation
+* What is meant by this?
+  * http://en.wikipedia.org/wiki/Federation_%28information_technology%29 "In networking systems, to be federated means users are able to send messages from one network to the other."
 
-* Formalize and fully document Server/Server Communication
-  * Do we have server/server communication? What do you have in mind here?
+VII) Formalize and fully document Server/Server Communication
+* Do we have server/server communication? What do you have in mind here?
 
-* Refactor the server to some optimized language: Go, or C++, or Erlang, or Python
-  * "The idea generally is to make a standalone server as fast as possible."
-  * I think this should be a future release and not version 1.0. Definitely up for discussion (JT)
+VIII) Refactor the server to some optimized language: Go, or C++, or Erlang, or Python
+* "The idea generally is to make a standalone server as fast as possible."
+* I think this should be a future release and not version 1.0. Definitely up for discussion (JT)
 
 
 ### Other major milestones to discuss:
@@ -50,19 +50,19 @@
 ### Data Types and Target Platforms
 * Data types: what are the data types we want to support
   * How will our target platforms drive the data types that we want to support?
-  * Should the Arduino be our base client that we use to base our 
+  * Should the Arduino be our base client that we use to base our (Decided: Yes)
 * Standard data types  
-  * We don’t want to loose the range  
+  * We don’t want to lose the range  
   * Agreed to add number that aligns to Arduino Uno integer  
-  * Considering adding a float data type as core data type  
+  * Considering adding a float data type as core data type (Consideration: do we use the imperfect representation of a float as a decimal in the JSON, or parse the float to/from a raw HEX value to preserve the value fully intact but make it more opaque to humans. One option is to have a more complex object that wraps both and the library can choose which to use. Same consideration comes up if we want to support double)
 * What does it mean to be a standard/supported data types  
-  * These types will be integrated into the libraries  
+  * These types will be integrated into the libraries (I'm imagining library tiers, where tier 1 supports all "base" types, and tier 2 supports all "extended" types.)
 * High level data types  
   * What high level types could also be helpful to have  
   * Do we want to have a 0 to 1 or a 1 to -1 range  
   * Vec2 is another type that could be useful to have  
   * Let’s talk on the wiki about what additional types we want  
-  * Create a spreadsheet that maps out the target platforms and what data types they support
+  * Create a spreadsheet that maps out the target platforms and what data types they support (Done: https://docs.google.com/spreadsheet/ccc?key=0Au1jvUiMMszidEk1bW1mOTBOUGRMRkhTemJobzl1MUE&usp=sharing)
 * Community data types   
   * Create ways for people to create data types and share with the community  
   * Think about ways to enable people to share a data type  
