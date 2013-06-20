@@ -54,15 +54,19 @@ VIII) Refactor the server to some optimized language: Go, or C++, or Erlang, or 
 * Standard data types  
   * We don’t want to lose the range  
   * Agreed to add number that aligns to Arduino Uno integer  
-  * Considering adding a float data type as core data type (Consideration: do we use the imperfect representation of a float as a decimal in the JSON, or parse the float to/from a raw HEX value to preserve the value fully intact but make it more opaque to humans. One option is to have a more complex object that wraps both and the library can choose which to use. Same consideration comes up if we want to support double)
+  * Considering adding a float data type as core data type 
+    *(Consideration: do we use the imperfect representation of a float as a decimal in the JSON, or parse the float to/from a raw HEX value to preserve the value fully intact but make it more opaque to humans. One option is to have a more complex object that wraps both and the library can choose which to use. Same consideration comes up if we want to support double)
+      *(see http://www.cplusplus.com/reference/cstdio/printf/ with specifier 'a')
 * What does it mean to be a standard/supported data types  
-  * These types will be integrated into the libraries (I'm imagining library tiers, where tier 1 supports all "base" types, and tier 2 supports all "extended" types.)
+  * These types will be integrated into the libraries 
+    *(I'm imagining library tiers, where tier 1 supports all "base" types, and tier 2 supports all "extended" types.)
 * High level data types  
   * What high level types could also be helpful to have  
   * Do we want to have a 0 to 1 or a 1 to -1 range  
   * Vec2 is another type that could be useful to have  
   * Let’s talk on the wiki about what additional types we want  
-  * Create a spreadsheet that maps out the target platforms and what data types they support (Done: https://docs.google.com/spreadsheet/ccc?key=0Au1jvUiMMszidEk1bW1mOTBOUGRMRkhTemJobzl1MUE&usp=sharing)
+  * Create a spreadsheet that maps out the target platforms and what data types they support 
+    *(Done: https://docs.google.com/spreadsheet/ccc?key=0Au1jvUiMMszidEk1bW1mOTBOUGRMRkhTemJobzl1MUE&usp=sharing)
 * Community data types   
   * Create ways for people to create data types and share with the community  
   * Think about ways to enable people to share a data type  
