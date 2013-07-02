@@ -13,7 +13,9 @@ In order to continue to build momentum for getting to Spacebrew version 1.0 we b
 I think we are all interested in looking at Spacebrew as something more than just a Websockets-based server/client service or toolkit. With that in mind we should discuss a bit further what this vision means. That said, my personal perspective is that this feature/vision should be brought to life in a future release (e.g. version 2.0). Julio.
 
 #Quin's Dreams
-* Spacebrew over Serial/Bluetooth/Http/Carrier Pidgeon/...
+* Spacebrew over Serial/Bluetooth/Http/OSC/UDP/Carrier Pidgeon/...
 * brief Spacebrew packet (fixed format?)
 * versioned Spacebrew comm.
 * federation
+* P2P support or bootstrapping (or via federation & integrated servers)
+* Automatic server locating (Bonjour-esque?)
