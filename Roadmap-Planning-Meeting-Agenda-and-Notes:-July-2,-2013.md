@@ -11,3 +11,9 @@ In order to continue to build momentum for getting to Spacebrew version 1.0 we b
 
 ### Spacebrew Beyond Websockets / as Methodology
 I think we are all interested in looking at Spacebrew as something more than just a Websockets-based server/client service or toolkit. With that in mind we should discuss a bit further what this vision means. That said, my personal perspective is that this feature/vision should be brought to life in a future release (e.g. version 2.0). Julio.
+
+#Quin's Dreams
+* Spacebrew over Serial/Bluetooth/Http/Carrier Pidgeon/...
+* brief Spacebrew packet (fixed format?)
+* versioned Spacebrew comm.
+* federation
