@@ -1,2 +1,3 @@
 This page features a list of the agendas and meetings notes from the bi-weekly Cross Country Jams:  
 * [Roadmap Planning Meeting Agenda and Notes: June 18, 2013](https://github.com/Spacebrew/spacebrew/wiki/Roadmap-Planning---Meeting-Agenda-and-Notes:-June-18,-2013)
+* [Roadmap Planning Meeting Agenda and Notes: July 2, 2013](https://github.com/Spacebrew/spacebrew/wiki/Roadmap-Planning-Meeting-Agenda-and-Notes:-July-2,-2013)
