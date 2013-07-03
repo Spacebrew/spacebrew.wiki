@@ -19,3 +19,11 @@ I think we are all interested in looking at Spacebrew as something more than jus
 * federation
 * P2P support or bootstrapping (or via federation & integrated servers)
 * Automatic server locating (Bonjour-esque?)
+
+
+#Post-Mortem
+* 1.0-beta release early October
+  * Vagrant?/Fezzik/Puppet/Salt Stack deployment image
+  * Document communication and make "methodology" clear
+  * Add some Integer type
+  * Version communication
