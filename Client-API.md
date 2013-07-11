@@ -36,7 +36,7 @@ Data is sent from Client apps to the Spacebrew server, and back, using the simpl
 ```
 {
     "message":{
-        "clientName": CLIENT NAME (Must match the name in the config statement)
+        "clientName":"CLIENT NAME (Must match the name in the config statement)",
         "name":"PUBLISHER NAME (outgoing messages), SUBSCRIBER NAME (incoming messages)",
         "type":"DATA TYPE",
         "value":"VALUE",
